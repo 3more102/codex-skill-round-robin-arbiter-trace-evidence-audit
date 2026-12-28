@@ -1,0 +1,54 @@
+test_accept_null_idle_failure (test_audit.AuditTest.test_accept_null_idle_failure) ... ok
+test_accepted_type_invalid (test_audit.AuditTest.test_accepted_type_invalid) ... ok
+test_aggregate_fail (test_audit.AuditTest.test_aggregate_fail) ... ok
+test_aggregate_review (test_audit.AuditTest.test_aggregate_review) ... ok
+test_bad_number_tokens (test_audit.AuditTest.test_bad_number_tokens) ... ok
+test_bad_utf8 (test_audit.AuditTest.test_bad_utf8) ... ok
+test_case_bound (test_audit.AuditTest.test_case_bound) ... ok
+test_changed_before_open (test_audit.AuditTest.test_changed_before_open) ... ok
+test_changed_during_read (test_audit.AuditTest.test_changed_during_read) ... ok
+test_claim_bool_invalid (test_audit.AuditTest.test_claim_bool_invalid) ... ok
+test_claim_count_bound (test_audit.AuditTest.test_claim_count_bound) ... ok
+test_complete_pass (test_audit.AuditTest.test_complete_pass) ... ok
+test_contradiction (test_audit.AuditTest.test_contradiction) ... ok
+test_deep_json (test_audit.AuditTest.test_deep_json) ... ok
+test_duplicate_id (test_audit.AuditTest.test_duplicate_id) ... ok
+test_duplicate_json_key (test_audit.AuditTest.test_duplicate_json_key) ... ok
+test_duplicate_step_invalid (test_audit.AuditTest.test_duplicate_step_invalid) ... ok
+test_empty_cases (test_audit.AuditTest.test_empty_cases) ... ok
+test_empty_rows_review (test_audit.AuditTest.test_empty_rows_review) ... ok
+test_explicit_null_witness_review (test_audit.AuditTest.test_explicit_null_witness_review) ... ok
+test_extra_row_field (test_audit.AuditTest.test_extra_row_field) ... ok
+test_gap_invalid (test_audit.AuditTest.test_gap_invalid) ... ok
+test_grant_type_invalid (test_audit.AuditTest.test_grant_type_invalid) ... ok
+test_idle_hold (test_audit.AuditTest.test_idle_hold) ... ok
+test_illegal_accept_unknown_pointer_no_recovery (test_audit.AuditTest.test_illegal_accept_unknown_pointer_no_recovery) ... ok
+test_initial_pointer_invalid (test_audit.AuditTest.test_initial_pointer_invalid) ... ok
+test_max_requesters (test_audit.AuditTest.test_max_requesters) ... ok
+test_missing_claim_review (test_audit.AuditTest.test_missing_claim_review) ... ok
+test_missing_required_row_field (test_audit.AuditTest.test_missing_required_row_field) ... ok
+test_missing_witness_review (test_audit.AuditTest.test_missing_witness_review) ... ok
+test_nonregular (test_audit.AuditTest.test_nonregular) ... ok
+test_null_claim (test_audit.AuditTest.test_null_claim) ... ok
+test_num_requesters_invalid (test_audit.AuditTest.test_num_requesters_invalid) ... ok
+test_one_requester_wrap (test_audit.AuditTest.test_one_requester_wrap) ... ok
+test_out_of_range_grant_evidence_fail (test_audit.AuditTest.test_out_of_range_grant_evidence_fail) ... ok
+test_out_of_range_pointer_witness_fail (test_audit.AuditTest.test_out_of_range_pointer_witness_fail) ... ok
+test_oversize (test_audit.AuditTest.test_oversize) ... ok
+test_pointer_type_invalid (test_audit.AuditTest.test_pointer_type_invalid) ... ok
+test_pointer_wrong_hold (test_audit.AuditTest.test_pointer_wrong_hold) ... ok
+test_replaced_final_path (test_audit.AuditTest.test_replaced_final_path) ... ok
+test_request_mask_bool_invalid (test_audit.AuditTest.test_request_mask_bool_invalid) ... ok
+test_request_mask_outside_domain_invalid (test_audit.AuditTest.test_request_mask_outside_domain_invalid) ... ok
+test_row_bound (test_audit.AuditTest.test_row_bound) ... ok
+test_seeded_independent_oracle (test_audit.AuditTest.test_seeded_independent_oracle) ... ok
+test_step_type_invalid (test_audit.AuditTest.test_step_type_invalid) ... ok
+test_unknown_claim (test_audit.AuditTest.test_unknown_claim) ... ok
+test_wrong_priority_legal_actual_advance (test_audit.AuditTest.test_wrong_priority_legal_actual_advance) ... ok
+test_wrong_unaccepted_grant_holds_pointer (test_audit.AuditTest.test_wrong_unaccepted_grant_holds_pointer) ... ok
+test_wrong_version (test_audit.AuditTest.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 1.368s
+
+OK

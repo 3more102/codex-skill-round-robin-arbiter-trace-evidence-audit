@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "p",
+      "num_requesters": 3,
+      "initial_pointer": 2,
+      "rows": [
+        {
+          "step": 10,
+          "request_mask": 3,
+          "grant": 0,
+          "accepted": true,
+          "pointer_after": 1
+        },
+        {
+          "step": 11,
+          "request_mask": 6,
+          "grant": 1,
+          "accepted": false,
+          "pointer_after": 1
+        },
+        {
+          "step": 12,
+          "request_mask": 4,
+          "grant": 2,
+          "accepted": true,
+          "pointer_after": 0
+        }
+      ],
+      "claims": {
+        "rows": 3,
+        "accepted": 2,
+        "idle_rows": 0,
+        "grant_errors": 0,
+        "accept_errors": 0,
+        "pointer_errors": 0,
+        "missing_pointer_witnesses": 0,
+        "unresolved_priority_rows": 0
+      }
+    }
+  ]
+}
